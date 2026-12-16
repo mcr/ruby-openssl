@@ -4,7 +4,7 @@ require 'fileutils'
 
 # note that this assumes that commands like:
 # tpm2_createak --tcti=swtpm:port=4523 -C 0x81010001 -G rsa -g sha256 -s rsassa -c ak_rsa.ctxi -u ak_rsa.pub -n ak_rsa.name
-# tpm2_evictcontrol --tcti=swtpm:port=4523 -C o -c ak_rsa.ctx 0x81010003
+# tpm2_evictcontrol --tcti=swtpm:port=4523 -C o -c ak_rsa.ctxi 0x81010003
 # have been run
 
 cwd=Pathname.new(FileUtils.pwd())
